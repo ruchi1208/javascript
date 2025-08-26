@@ -1,0 +1,47 @@
+.button{
+    height: 40px;
+    width: 100px;
+    background-color: skyblue;
+    border: none;
+    border-radius: 8px;
+}
+.table-main{
+    display: flex;
+    justify-content: center;
+}
+.table1{
+    padding: 10px;
+    background-color: powderblue;
+    border: 5px solid black;
+    border-collapse: separate;
+    margin-top: 10px;
+    text-align: center;
+    width: 700px;
+}
+h1{
+    display: flex;
+    justify-content: center;
+}
+.addtask{
+    display: flex;
+    justify-content: center;
+}
+.button3, .button4{
+    border: none;
+    height: 30px;
+    width: 100px;
+    background-color: skyblue;
+}
+input{
+    border-radius: 2px;
+    border-color: cadetblue;
+}
+.color{
+    background-color: aquamarine;
+}
+.button3:hover{
+  background-color: rgb(4, 57, 247);
+}
+button:hover{
+  background-color: rgb(105, 118, 164);
+}

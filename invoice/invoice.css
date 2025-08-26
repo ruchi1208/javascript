@@ -1,0 +1,77 @@
+body {
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      background-color: #ccc;
+    }
+    .main {
+      background: #fff;
+      padding: 20px;
+      width: 600px;
+      border: 2px solid #333;
+      border-radius: 8px;
+
+    }
+    h2 {
+      margin-top: 20px;
+      color: teal;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+    .row label {
+      margin-right: 10px;
+      font-weight: bold;
+    }
+    .row input {
+      flex: 2;
+      padding: 6px;
+      margin-right: 20px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 20px;
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 8px;
+      text-align: center;
+    }
+    th {
+      background: lightseagreen;
+      color: white;
+    }
+    input {
+      width: 100%;
+      padding: 5px;
+      border: 1px solid black;
+      text-align: center;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: lightseagreen;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: teal;
+    }
+    h3 {
+      text-align: right;
+      margin-top: 20px;
+      color: #333;
+    }
+
+    .line{
+        color: white;
+        background-color: lightseagreen;
+        padding: 10px;
+    }
